@@ -1,14 +1,17 @@
 import java.util.*;
-class Pattern8{
+class Pattern18{
 	public static void main(String[] args){
 		Scanner sc = new Scanner(System.in);
 
-		System.out.println("Enter the number : ");
-		int n = sc.nextInt();
+		System.out.println("Enter the number of rows : ");
+		int rows = sc.nextInt();
 
-		for(int i=10;i>=1;i--){
-			System.out.print(n*i);
-			if(i>1) System.out.print(",");
+		char ch = 'A';
+		for(int i=1;i<=rows;i++){
+			for(int j=1;j<=rows;j++){
+				System.out.print(ch+++"\t");
+			}
+		System.out.println();
 		}
 	}
 }

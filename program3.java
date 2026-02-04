@@ -1,13 +1,16 @@
 import java.util.*;
-class Pattern3{
+class Pattern13{
 	public static void main(String[] args){
 		Scanner sc = new Scanner(System.in);
-	
-		System.out.println("Enter the number : ");
-		int N = sc.nextInt();
-		for(int i=100;i<100+N;i++){
-			System.out.print(i);
-			if(i<(100+N-1)) System.out.print(",");
+
+		System.out.println("Enter the number of rows : ");
+		int rows = sc.nextInt();
+
+		for(int i=0;i<rows;i++){
+			for(int j=0;j<rows;j++){
+				System.out.print("1\t");
+			}
+		System.out.println();
 		}
 	}
 }

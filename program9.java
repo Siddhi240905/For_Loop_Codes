@@ -1,15 +1,17 @@
 import java.util.*;
-class Pattern9{
+class Pattern19{
 	public static void main(String[] args){
 		Scanner sc = new Scanner(System.in);
 
-		System.out.println("Enter the number : ");
-		int n = sc.nextInt();
+		System.out.println("Enter the number of rows : ");
+		int rows = sc.nextInt();
 
-		int sum = 0;
-		for(int i=0;i<=n;i++){
-			sum = sum + i;
+		for(int i=1;i<=rows;i++){
+			char ch = 'A';
+			for(int j=1;j<=rows;j++){
+				System.out.print(ch+++"\t");
+			}
+		System.out.println();
 		}
-		System.out.println("Sum is : "+sum);
 	}
 }

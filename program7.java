@@ -1,15 +1,16 @@
 import java.util.*;
-class Pattern7{
+class Pattern17{
 	public static void main(String[] args){
 		Scanner sc = new Scanner(System.in);
-
-		System.out.println("Enter the number : ");
-		int n = sc.nextInt();
-		int prod = 1;
-		for(int i=1;i<=10;i++){
-			prod = n * i;
-			System.out.print(prod);
-			if(i<10) System.out.print(",");
+	
+		System.out.println("Enter the number of rows : ");
+		int rows = sc.nextInt();
+		
+		for(int i=1;i<=rows;i++){
+			for(int j=rows;j>=1;j--){
+				System.out.print(j+"\t");
+			}
+		System.out.println();
 		}
 	}
-}
+}	
